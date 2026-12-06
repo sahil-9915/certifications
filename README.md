@@ -1,7 +1,5 @@
 # Online Certifications and Badges
 
-Each Credly badge links to its public verification page.
-
 | Badge | Certification | Issuer | Issued | Verify |
 | :---: | --- | --- | --- | --- |
 | <img src="https://images.credly.com/images/f3ae0407-0eaa-4af7-ab15-0735c81af889/linkedin_thumb_Foundations_20of_20Quantum_20Error_20Correction_20.png" width="90" alt="Foundations of Quantum Error Correction badge"> | Foundations of Quantum Error Correction | IBM | April 2026 | [Credly](https://www.credly.com/badges/3f9dff06-103c-46e9-b502-5605c491f0d1/public_url) |
